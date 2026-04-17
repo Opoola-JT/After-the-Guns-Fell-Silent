@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>After the Guns Fell Silent | Cecilia Umoren</title>
+  <meta name="description" content="Order After the Guns Fell Silent by Cecilia Umoren. Available on Amazon, from the Nigerian publisher, and at select bookshops." />
+  <style>
+    :root {
+      --bg: #fff8f3;
+      --card: #ffffff;
+      --text: #1f1a17;
+      --muted: #6f6258;
+      --accent: #d95c1a;
+      --accent-dark: #b74810;
+      --border: #f0ddd0;
+      --shadow: 0 10px 30px rgba(0,0,0,0.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #fff8f3 0%, #fff3eb 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(960px, 92%);
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 40px 0 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .book-image {
+      width: 100%;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: block;
+      object-fit: cover;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 1.05;
+      margin: 0 0 12px;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .meta {
+      font-size: 1rem;
+      margin-bottom: 24px;
+      color: var(--text);
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: 0.2s ease;
+      border: 2px solid transparent;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn-secondary:hover {
+      background: #fff3ec;
+      transform: translateY(-1px);
+    }
+
+    .section {
+      padding: 22px 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 1.5rem;
+    }
+
+    p {
+      margin-top: 0;
+    }
+
+    .store-list {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .store-list li {
+      margin-bottom: 10px;
+    }
+
+    .footer {
+      padding: 28px 0 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .link-button {
+      background: none;
+      border: none;
+      color: #0b57d0;
+      text-decoration: underline;
+      padding: 0;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    @media (max-width: 760px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 20px;
+      }
+
+      .button-group {
+        flex-direction: column;
+      }
+
+      .btn {
+        text-align: center;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <img src="book-photo.jpg" alt="After the Guns Fell Silent by Cecilia Umoren" class="book-image" />
+        </div>
+        <div>
+          <div class="eyebrow">Now Available</div>
+          <h1>After the Guns Fell Silent</h1>
+          <p class="subtitle">Personal Stories of Survival from the Nigerian Civil War</p>
+          <p class="meta"><strong>Edited by Cecilia Umoren</strong></p>
+          <p>
+            A powerful anthology of personal stories that explores survival, memory, loss, and resilience in the aftermath of the Nigerian Civil War.
+          </p>
+
+          <div class="button-group">
+            <button class="btn btn-primary" onclick="openAmazon()">Order on Amazon</button>
+            <button class="btn btn-secondary" onclick="openNigeria()">Order in Nigeria</button>
+          </div>
+
+          <p style="color: var(--muted); margin-bottom: 0;">
+            Also available at select bookshops, including Rovingheights stores in Lagos, Abuja, and Ibadan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <h2>About the Book</h2>
+          <p>
+            <em>After the Guns Fell Silent</em> brings together deeply human stories of those who lived through and beyond the Nigerian Civil War. Through firsthand accounts, the anthology preserves memory, honours survival, and invites reflection across generations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <h2>Where to Buy</h2>
+          <ul class="store-list">
+            <li>
+              <strong>Amazon</strong> — ebook, hardcover, and paperback<br />
+              <button class="link-button" onclick="openAmazon()">Buy on Amazon</button>
+            </li>
+            <li>
+              <strong>Narrative Landscape Press</strong> — delivery anywhere in Nigeria<br />
+              <button class="link-button" onclick="openNigeria()">Order in Nigeria</button>
+            </li>
+            <li>
+              <strong>Bookshops</strong> — available at Rovingheights stores in Lagos, Abuja, and Ibadan
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container">
+        © Cecilia Umoren
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function openAmazon() {
+      window.open("[amazon.com](https://www.amazon.com/dp/9786157648)", "_blank", "noopener,noreferrer");
+    }
+
+    function openNigeria() {
+      window.open("[narrativelandscape.com](https://www.narrativelandscape.com/product/after-the-guns-fell-silent/)", "_blank", "noopener,noreferrer");
+    }
+  </script>
+</body>
+</html>
